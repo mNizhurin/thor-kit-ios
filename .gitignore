@@ -1,0 +1,21 @@
+# Xcode
+.DS_Store
+*.xcodeproj/project.xcworkspace
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.xcarchive
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# AI context (local only)
+.ai-factory.json
+.claude/
+.mcp.json
+AGENTS.md
