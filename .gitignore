@@ -1,5 +1,9 @@
 # Xcode
 .DS_Store
+.idea/
+.vscode/
+buildServer.json
+.xcodebuildmcp/
 *.xcodeproj/project.xcworkspace
 *.xcodeproj/xcuserdata/
 *.xcworkspace/xcuserdata/
